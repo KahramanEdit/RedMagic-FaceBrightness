@@ -2,6 +2,10 @@
 
 # 💡 RedMagic FaceBrightness
 
+> [!NOTE]
+> This module requires the **MagicControl** module to be installed and the **Max Brightness** setting within it to be enabled in order to function properly.
+>
+
 **Forces maximum screen brightness during face unlock to improve low-light recognition speed and accuracy on RedMagic / Nubia devices**
 
 [![Android](https://img.shields.io/badge/Android-16-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#)
